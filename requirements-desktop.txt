@@ -1,0 +1,13 @@
+# Optional: only needed to run this app as a standalone desktop window
+# (python desktop_launcher.py) instead of opening it in a browser tab.
+# Install alongside the core requirements.txt:
+#
+#   pip install -r requirements.txt
+#   pip install -r requirements-desktop.txt
+#
+# On Linux, pywebview also needs a system GUI toolkit with Python
+# bindings -- GTK (python3-gi, gir1.2-webkit2-4.1) or Qt (PyQt6/PySide6)
+# -- since it has no built-in webview of its own on that platform.
+# Mac and Windows use the OS's own built-in webview and need nothing
+# extra installed at the system level.
+pywebview==6.2.1

@@ -1,0 +1,36 @@
+# Core web app framework
+streamlit==1.62.0
+
+# Cellpose-SAM (Cellpose v4+) for deep-learning cell segmentation.
+# NOTE: this pulls in torch + torchvision, which are large (~1 GB+)
+# downloads with CUDA runtime dependencies even for CPU-only use.
+# Pretrained weights ("cpsam") are downloaded from Hugging Face on
+# first use and cached in ~/.cellpose/models.
+cellpose==4.2.1.1
+torch==2.13.0
+torchvision==0.28.0
+
+# Image processing / measurements
+scikit-image==0.26.0
+opencv-python-headless==5.0.0.93
+scipy==1.18.1
+numpy==2.5.2
+Pillow==12.3.0
+matplotlib==3.11.1
+
+# Data handling
+pandas==3.0.5
+
+# Microscopy TIFF I/O (multi-page / multi-channel)
+tifffile==2026.8.23
+
+# Testing (automated ground-truth validation suite, tests/test_validation.py)
+pytest==9.1.1
+
+# VitaminP: optional second segmentation backend, for H&E histology and
+# multiplex-immunofluorescence (MIF) whole-cell segmentation. The app
+# degrades gracefully (same pattern as Cellpose-SAM) if this isn't
+# installed or its pretrained weights can't be downloaded.
+vitaminp==0.3.2
+openslide-bin==4.0.1.2
+shapely==2.1.2
